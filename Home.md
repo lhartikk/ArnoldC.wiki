@@ -17,7 +17,7 @@ YOU HAVE BEEN TERMINATED
 
 ## Statements
 
-##Printing
+###Printing
 The statement `TALK TO THE HAND` is used to print string or variables.
 Printing a string
 ```
@@ -42,4 +42,43 @@ HEY CHRISTMAS TREE varFalse
 YOU SET US UP @I LIED
 HEY CHRISTMAS TREE varTrue
 YOU SET US UP @NO PROBLEMO
+```
+
+###Assigning variables
+Variable assignment is done using the pattern
+```
+GET TO THE CHOPPER myvar
+HERE IS MY INVITATION firstOperand
+[operations]
+ENOUGH TALK
+```
+
+####Arithmetic operations
+Plus
+```
+GET UP operand
+```
+Minus
+```
+GET DOWN operand
+```
+Multiplication
+```
+YOU'RE FIRED operand
+```
+Division
+```
+HE HAD TO SPLIT operand
+```
+
+All the arithmetic operations have the same precedence.
+
+Example: `a = (4 + b) * 2`
+
+```
+GET TO THE CHOPPER a
+HERE IS MY INVITATION 4
+GET UP b
+YOU'RE FIRED 2
+ENOUGH TALK
 ```
