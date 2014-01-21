@@ -52,6 +52,7 @@ HERE IS MY INVITATION firstOperand
 [operations]
 ENOUGH TALK
 ```
+The `HERE IS MY INVITATION` sets a value on the top of the stack. The rest of the operations always apply to the current value of the stack which is finally assigned to the `myvar` variable.
 
 ####Arithmetic operations
 Plus
@@ -73,7 +74,7 @@ HE HAD TO SPLIT operand
 
 All the arithmetic operations have the same precedence.
 
-Example: `a = (4 + b) * 2`
+**Example** `a = (4 + b) * 2`
 
 ```
 GET TO THE CHOPPER a
@@ -82,3 +83,40 @@ GET UP b
 YOU'RE FIRED 2
 ENOUGH TALK
 ```
+
+####Logical operations
+
+True statements result the value of 1 and false statements the value of 0.
+
+Equal to
+```
+YOU ARE NOT YOU YOU ARE ME operand
+```
+Greater than
+```
+LET OF SOME STEAM BENNET operand
+```
+Or
+```
+CONSIDER THAT A DIVORCE operand
+```
+And
+```
+KNOCK KNOCK operand
+```
+
+**Example** `a = ( b + 5 ) > c`
+```
+GET TO THE CHOPPER a
+HERE IS MY INVITATION b
+GET UP 5
+LET OF SOME STEAM BENNET c
+ENOUGH TALK
+```
+**Example** `a = (b || c) && d`
+```
+GET TO THE CHOPPER a
+HERE IS MY INVITATION b
+CONSIDER THAT A DIVORCE c
+KNOCK KNOCK d
+ENOUGH TALK 
