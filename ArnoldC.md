@@ -243,7 +243,7 @@ ENOUGH TALK
 CHILL
 YOU HAVE BEEN TERMINATED
 ```
-###Declaring a modulus function and using it from the main method
+###Declaring a modulo function and using it from the main method
 ```
 IT'S SHOWTIME
 HEY CHRISTMAS TREE result1
