@@ -18,7 +18,7 @@ YOU HAVE BEEN TERMINATED
 ## Statements
 
 ###Printing
-The statement `TALK TO THE HAND` is used to print string or variables.
+The statement `TALK TO THE HAND` is used to print strings or variables.
 Printing a string
 ```
 TALK TO THE HAND "tipetipe tip tap"
