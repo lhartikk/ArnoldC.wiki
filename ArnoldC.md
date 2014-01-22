@@ -127,14 +127,14 @@ The condition branch is executed if the value is anything other than 0.
 ####If
 `if (value) [statements]`
 ```
-YOU ARE YOU NOT ME value
+BECAUSE I'M GOING TO SAY PLEASE value
 [statements]
 YOU HAVE NO RESPECT FOR LOGIC
 ```
 ####If Else
 `if (value) [statements] else [statements]`
 ```
-YOU ARE YOU NOT ME value
+BECAUSE I'M GOING TO SAY PLEASE value
 [statements]
 BULLSHIT
 [statements]
