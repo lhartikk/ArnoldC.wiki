@@ -1,4 +1,4 @@
-ArnoldC is an imperative programming language where the basic keywords are replaced with quotes from different  Schwarzenegger movies. Parsing is done with [Parboiled](https://github.com/sirthias/parboiled) and [ASM](http://asm.ow2.org/) is used to generate the Java bytecode
+ArnoldC is an imperative programming language where the basic keywords are replaced with quotes from different  Schwarzenegger movies. Parsing is done with [Parboiled](https://github.com/sirthias/parboiled) and [ASM](http://asm.ow2.org/) is used to generate the Java bytecode.
 
 ## Main method
 Every ArnoldC program must have a main method. The form is:
