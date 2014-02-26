@@ -293,3 +293,6 @@ ENOUGH TALK
 I'LL BE BACK remainder
 HASTA LA VISTA, BABY
 ```
+
+###FizzBuzz Implementation
+https://gist.github.com/georg/9224355
