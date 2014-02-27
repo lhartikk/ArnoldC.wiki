@@ -21,7 +21,7 @@ YOU HAVE BEEN TERMINATED
 The statement `TALK TO THE HAND` is used to print strings or variables.
 Printing a string
 ```
-TALK TO THE HAND "tipetipe tip tap"
+TALK TO THE HAND "happy families are all alike"
 ```
 Printing a variable
 ```
