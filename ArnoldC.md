@@ -193,7 +193,7 @@ YOU HAVE BEEN TERMINATED
 ```
 
 ##Methods
-Methods must be defined outside the main method. The method arguments are defined with `I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg`. The one-liner must be added for each argument separately. `GET YOUR ASS TO MARS` at the end of the "method declaration" indicates the method is non-void. `I'LL BE BACK` is the keyword for RETURN and it can take an operand depending whether the method is void or not.
+Methods must be defined outside the main method. The method arguments are defined with `I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg`. The one-liner must be added for each argument separately. `GIVE THESE PEOPLE AIR` at the end of the "method declaration" indicates the method is non-void. `I'LL BE BACK` is the keyword for RETURN and it can take an operand depending whether the method is void or not.
 
 A void method
 ```
@@ -207,7 +207,7 @@ A non-void method that takes two parameters
 LISTEN TO ME VERY CAREFULLY methodName
 I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg1
 I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg2
-GET YOUR ASS TO MARS
+GIVE THESE PEOPLE AIR
 [Statements]
 HASTA LA VISTA, BABY
 ```
