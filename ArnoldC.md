@@ -17,7 +17,7 @@ YOU HAVE BEEN TERMINATED
 
 ## Statements
 
-###Printing
+### Printing
 The statement `TALK TO THE HAND` is used to print strings or variables.
 Printing a string
 ```
@@ -28,7 +28,7 @@ Printing a variable
 TALK TO THE HAND myvar
 ```
 
-###Declaring variables
+### Declaring variables
 The only variable type in ArnoldC is a 16bit signed integer. A value must be given to the variable when it is declared.
 ```
 HEY CHRISTMAS TREE variablename
@@ -44,7 +44,7 @@ HEY CHRISTMAS TREE varTrue
 YOU SET US UP @NO PROBLEMO
 ```
 
-###Assigning variables
+### Assigning variables
 Variable assignment is done using the pattern
 ```
 GET TO THE CHOPPER myvar
@@ -54,7 +54,7 @@ ENOUGH TALK
 ```
 The `HERE IS MY INVITATION` sets a value on the top of the stack. The rest of the operations always apply to the current value of the stack which is finally assigned to the `myvar` variable.
 
-####Arithmetic operations
+#### Arithmetic operations
 Plus
 ```
 GET UP operand
@@ -84,7 +84,7 @@ YOU'RE FIRED 2
 ENOUGH TALK
 ```
 
-####Logical operations
+#### Logical operations
 
 True statements result the value of 1 and false statements the value of 0.
 
@@ -122,16 +122,16 @@ KNOCK KNOCK d
 ENOUGH TALK
 ```
 
-###Condition statements
+### Condition statements
 The condition branch is executed if the value is anything other than 0.
-####If
+#### If
 `if (value) [statements]`
 ```
 BECAUSE I'M GOING TO SAY PLEASE value
 [statements]
 YOU HAVE NO RESPECT FOR LOGIC
 ```
-####If Else
+#### If Else
 `if (value) [statements] else [statements]`
 ```
 BECAUSE I'M GOING TO SAY PLEASE value
@@ -165,7 +165,7 @@ BECAUSE I'M GOING TO SAY PLEASE result
 TALK TO THE HAND "a is greater b"
 YOU HAVE NO RESPECT FOR LOGIC
 ```
-####While
+#### While
 ```
 STICK AROUND value
 [statements]
@@ -192,7 +192,7 @@ CHILL
 YOU HAVE BEEN TERMINATED
 ```
 
-##Methods
+## Methods
 Methods must be defined outside the main method. The method arguments are defined with `I NEED YOUR CLOTHES YOUR BOOTS AND YOUR MOTORCYCLE arg`. The one-liner must be added for each argument separately. `GIVE THESE PEOPLE AIR` at the end of the "method declaration" indicates the method is non-void. `I'LL BE BACK` is the keyword for RETURN and it can take an operand depending whether the method is void or not.
 
 A void method
@@ -212,10 +212,10 @@ GIVE THESE PEOPLE AIR
 HASTA LA VISTA, BABY
 ```
 
-##Feature examples
+## Feature examples
 More examples can be found from the [test package] (http://github.com/lhartikk/ArnoldC/tree/master/src/test/scala/org/arnoldc)
 
-###Printing squares from 1 to 10
+### Printing squares from 1 to 10
 ```
 IT'S SHOWTIME
 HEY CHRISTMAS TREE limit
@@ -243,7 +243,7 @@ ENOUGH TALK
 CHILL
 YOU HAVE BEEN TERMINATED
 ```
-###Declaring a modulo function and using it from the main method
+### Declaring a modulo function and using it from the main method
 ```
 IT'S SHOWTIME
 HEY CHRISTMAS TREE result1
@@ -294,5 +294,5 @@ I'LL BE BACK remainder
 HASTA LA VISTA, BABY
 ```
 
-###FizzBuzz Implementation
+### FizzBuzz Implementation
 https://gist.github.com/georg/9224355
